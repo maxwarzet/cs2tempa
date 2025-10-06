@@ -1,0 +1,98 @@
+﻿  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  kiero.cpp
+  cutlbuffer.cpp
+  utlhash.cpp
+  keyvalues.cpp
+  ISchemaClass.cpp
+  CCSPlayerController.cpp
+  C_CSPlayerPawn.cpp
+  C_CSWeaponBase.cpp
+  aim.cpp
+  chams.cpp
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\external\imgui\imgui_widgets.cpp(1181,197): warning C4244: аргумент: преобразование "float" в "ImDrawFlags", возможна потеря данных
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\external\imgui\sex.hpp(1,10): error C1083: Не удается открыть файл включение: D3DX11.h: No such file or directory,
+  (компиляция исходного файла "external/imgui/imgui_widgets.cpp")
+  
+  antiflash.cpp
+  fov.cpp
+  scenelight.cpp
+  SmokeRemove.cpp
+  viewmodel.cpp
+  CGameEntitySystem.cpp
+  interfaces.cpp
+  debug.cpp
+  config.cpp
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\config\config.cpp(60,39): warning C4305: аргумент: усечение из "double" в "float"
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\config\config.cpp(60,34): warning C4305: аргумент: усечение из "double" в "float"
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\config\config.cpp(60,29): warning C4305: аргумент: усечение из "double" в "float"
+  world.cpp
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\cs2\datatypes\keyvalues\keyvalues.cpp(16,46): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  hooks.cpp
+  inputsystem.cpp
+  keybinds.cpp
+  hud.cpp
+  log.cpp
+  math.cpp
+  vector.cpp
+  viewmatrix.cpp
+  gaa.cpp
+  patternscan.cpp
+  module.cpp
+  templeware.cpp
+  main.cpp
+  menu.cpp
+  visuals.cpp
+  schema.cpp
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\menu\hud.cpp(75,10): warning C4101: timeBuffer: неиспользованная локальная переменная
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244: инициализация: преобразование "_Ty" в "_Ty1", возможна потеря данных
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:             _Ty=unsigned long
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         ]
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         and
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:             _Ty1=uint8_t
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         ]
+  (компиляция исходного файла "source/templeware/utils/memory/patternscan/patternscan.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\utils\memory\patternscan\patternscan.cpp(30,26):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::pair<uint8_t,bool> &std::vector<std::pair<uint8_t,bool>,std::allocator<std::pair<uint8_t,bool>>>::emplace_back<unsigned long,bool>(unsigned long &&,bool &&)"
+              C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\source\templeware\utils\memory\patternscan\patternscan.cpp(30,38):
+              см. первую ссылку на "std::vector<std::pair<uint8_t,bool>,std::allocator<std::pair<uint8_t,bool>>>::emplace_back" в "PatternToBytes"
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(924,24):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<unsigned long,bool>(unsigned long &&,bool &&)"
+          with
+          [
+              _Ty=std::pair<uint8_t,bool>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(845,20):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<unsigned long,bool>(unsigned long &&,bool &&)"
+          with
+          [
+              _Ty=std::pair<uint8_t,bool>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(860,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<std::pair<uint8_t,bool>,_Ty,bool>(std::pair<uint8_t,bool> &,_Ty &&,bool &&) noexcept"
+          with
+          [
+              _Ty=unsigned long
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xutility(476,61):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::pair<uint8_t,bool>::pair<_T,bool,0>(_Other1 &&,_Other2 &&) noexcept"
+          with
+          [
+              _T=unsigned long,
+              _Other1=unsigned long,
+              _Other2=bool
+          ]
+  
+C:\Users\sklis\source\repos\SwapCheat - Internal\TempleWare-CS2\external\imgui\sex.hpp(1,10): error C1083: Не удается открыть файл включение: D3DX11.h: No such file or directory,
+  (компиляция исходного файла "source/templeware/menu/menu.cpp")
+  
